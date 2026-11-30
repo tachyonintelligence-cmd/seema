@@ -1,2 +1,5 @@
-# seema
-Digital visiting card — Seema [cb:21d38af9-4ebf-4449-acea-180b21a81b86]
+# Seema — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/seema/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
